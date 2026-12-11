@@ -1193,6 +1193,8 @@
     "date": "2026-10-07",
     "location": "서울",
     "locationEn": "Seoul, South Korea",
+    "body": "스마트라이프위크(SLW) 2026이 10월 6일부터 8일까지 3일간 서울 코엑스에서 개최되었습니다.\n\nBEE Lab에서는 황정윤, 이현수 연구원이 10월 7일 행사에 참가하여 \"UBEE(Urban Building Energy & Environment): 대리모델과 대규모 언어 모델 기반 도시 건물 에너지 분석 플랫폼\" 부스를 운영하였습니다. 직접 제작한 시연 영상을 통해 UBEE 플랫폼을 소개하고, 부스를 찾은 방문객들에게 플랫폼의 주요 기능과 활용 방안을 설명하였습니다.\n\n연구실의 연구 성과를 일반 방문객과 산업계에 직접 알리고 의견을 나눌 수 있는 뜻깊은 시간이었습니다.",
+    "bodyEn": "Smart Life Week (SLW) 2026 was held at COEX in Seoul from October 6 to 8, 2026.\n\nOn October 7, BEE Lab researchers Jeongyun Hwang and Hyeonsu Lee took part in the event and ran a booth titled \"UBEE (Urban Building Energy & Environment): An Urban Building Energy Analysis Platform Based on Surrogate Models and Large Language Models.\" Using a demonstration video they produced themselves, they introduced the UBEE platform and explained its key features and potential applications to visitors at the booth.\n\nIt was a meaningful opportunity to share our lab's research directly with the public and industry professionals, and to hear their feedback.",
     "images": [
       {
         "src": "News_Blog_JPG/beelab_images/News/2026 스마트 라이프 위크/2.jpg"
