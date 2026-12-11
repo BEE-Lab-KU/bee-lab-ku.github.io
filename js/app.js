@@ -375,9 +375,13 @@ function cleanBody(item) {
   var body = localizedField(item, 'body');
   var title = localizedField(item, 'title');
   if (!body) return '';
-  // Remove title if duplicated at start
-  if (title && body.indexOf(title) === 0) {
-    body = body.substring(title.length).replace(/^\s*\n/, '');
+  // Remove title only when the whole first line is the title.
+  // (본문이 "제목가 개최되었다"처럼 제목으로 시작하는 문장이면 지우지 않는다)
+  if (title) {
+    var firstLine = body.split('\n')[0];
+    if (firstLine.trim() === title.trim()) {
+      body = body.substring(firstLine.length).replace(/^\s*\n/, '');
+    }
   }
   // Remove date/location that duplicate the separate fields
   if (item.date) {
