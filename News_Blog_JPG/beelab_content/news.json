@@ -1087,8 +1087,8 @@
     "date": "2026-06-30",
     "location": "히로시마, 일본",
     "locationEn": "Hiroshima, Japan",
-    "body": "포스터 발표자 : 황정윤, 임지수\n황정윤, 임현우. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM) \n임지수, 임현우. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling",
-    "bodyEn": "Poster presenters: Jeongyun Hwang, Jisoo Lim\nHwang, J., Lim, H. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM) \nLim, J., Lim, H. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling",
+    "body": "제3회 한일국제심포지엄이 일본 히로시마에서 개최되었습니다. \n이번 국제학술대회에서는 황정윤 연구원, 임지수 연구원이 다음과 같은 주제로 포스터 발표를 진행하였습니다. \n\n황정윤, 임현우. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM) \n임지수, 임현우. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling\n\n포스터 발표를 통해 여러 연구자들과 활발히 의견을 나눌 수 있는 뜻깊은 시간이었습니다. 발표를 준비한 황정윤, 임지수 연구원 모두 고생 많았습니다!",
+    "bodyEn": "The 3rd Korea-Japan International Symposium was held in Hiroshima, Japan.\nAt this international symposium, researchers Jeongyun Hwang and Jisoo Lim gave poster presentations on the following studies.\n\nPoster presenters: Jeongyun Hwang, Jisoo Lim\n\nHwang, J., Lim, H. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM)\nLim, J., Lim, H. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling\n\nThe poster session was a valuable opportunity to engage in lively discussions with researchers from both countries. Great work to Jeongyun Hwang and Jisoo Lim on preparing their presentations!",
     "images": [
       {
         "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/001.jpg"
@@ -1097,10 +1097,14 @@
         "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/006.jpg"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/003.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/003.jpg",
+        "caption": "황정윤, 임현우. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM) ",
+        "captionEn": "Hwang, J., Lim, H. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM) "
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/004.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/004.jpg",
+        "caption": "임지수, 임현우. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling",
+        "captionEn": "Lim, J., Lim, H. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling"
       },
       {
         "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/005.jpg"
