@@ -1054,26 +1054,36 @@
     "date": "2026-06-26",
     "location": "평창",
     "locationEn": "Pyeongchang, South Korea",
-    "body": "대한설비공학회 하계학술발표대회\n발표자 : 이도연, 조정현, 한지웅, 백재욱, 이현수 \n이도연, 임현우. (2026). 건물 운영진단을 위한 LLM기반 데이터 분석 방법론 설계\n조정현, 임현우. (2026). 엘리베이터 샤프트 내 균일 냉각을 위한 유전 알고리즘 기반 급·배기 위치 최적화\n한지웅, 임현우. (2026). 데이터센터 폐열 회수 및 방류 수온 복원을 위한 수열원 히트펌프 시스템\n백재욱, 임현우. (2026). 공동주택 단지 실측 데이터를 활용한 단위세대 유형별 에너지 성능 격차 분석 사례 연구 (우수발표논문상)\n이현수, 임현우. (2026). 도시 단위 건물 에너지 분석을 위한 일사 반영 대리모델 개발",
-    "bodyEn": "Presenters: Doyeon Lee, Junghyun Cho, Jiung Han, Jaewook Baek, Hyeonsu Lee \nLee, D., Lim, H. (2026). Design of an LLM based data analysis methodology for building operation diagnostics\nCho, J., Lim, H. (2026). Genetic algorithm based optimization of supply and exhaust locations for uniform cooling within an elevator shaft\nHan, J., Lim, H. (2026). A water source heat pump system for data center waste heat recovery and discharge water temperature restoration\nBaek, J., Lim, H. (2026). A case study on the analysis of energy performance gaps by unit type using measured data from a multi family housing complex (Outstanding Presentation Award)\nLee, H., Lim, H. (2026). Development of a solar radiation reflecting surrogate model for urban scale building energy analysis",
+    "body": "2026 대한설비공학회 하계학술발표대회가 평창에서 6월 24일부터 26일까지 3일간 진행되었습니다. \n이번 학술발표대회에서는 이도연 연구원, 조정현 연구원, 한지웅 연구원, 백재욱 연구원, 이현수 연구원이 다음과 같은 주제로 발표를 진행하였습니다. \n\n이도연, 임현우. (2026). 건물 운영진단을 위한 LLM기반 데이터 분석 방법론 설계\n조정현, 임현우. (2026). 엘리베이터 샤프트 내 균일 냉각을 위한 유전 알고리즘 기반 급·배기 위치 최적화\n한지웅, 임현우. (2026). 데이터센터 폐열 회수 및 방류 수온 복원을 위한 수열원 히트펌프 시스템\n백재욱, 임현우. (2026). 공동주택 단지 실측 데이터를 활용한 단위세대 유형별 에너지 성능 격차 분석 사례 연구 (우수발표논문상)\n이현수, 임현우. (2026). 도시 단위 건물 에너지 분석을 위한 일사 반영 대리모델 개발\n\n3일간 다양한 주제의 발표를 듣고 우리 연구도 소개할 수 있는 뜻깊은 자리였습니다. 또한 백재욱 연구원의 우수발표논문상 수상을 축하합니다!",
+    "bodyEn": "The 2026 SAREK (Society of Air-Conditioning and Refrigerating Engineers of Korea) Summer Conference was held in Pyeongchang from June 24 to 26, 2026.\nAt this conference, researchers Doyeon Lee, Junghyun Cho, Jiung Han, Jaewook Baek, and Hyeonsu Lee presented the following studies.\n\nLee, D., Lim, H. (2026). Design of an LLM-based data analysis methodology for building operation diagnostics\nCho, J., Lim, H. (2026). Genetic algorithm-based optimization of supply and exhaust locations for uniform cooling within an elevator shaft\nHan, J., Lim, H. (2026). A water source heat pump system for data center waste heat recovery and discharge water temperature restoration\nBaek, J., Lim, H. (2026). A case study on the analysis of energy performance gaps by unit type using measured data from a multi-family housing complex (Outstanding Presentation Award)\nLee, H., Lim, H. (2026). Development of a solar radiation-reflecting surrogate model for urban-scale building energy analysis\n\nOver the three days, the conference offered a valuable opportunity to present our research and attend sessions on a wide range of topics of interest.\nCongratulations to Jaewook Baek on receiving the Outstanding Presentation Award!",
     "images": [
       {
         "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/단체사진.jpg"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/이도연 발표.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/이도연 발표.jpg",
+        "caption": "이도연, 임현우. (2026). 건물 운영진단을 위한 LLM기반 데이터 분석 방법론 설계",
+        "captionEn": "Lee, D., Lim, H. (2026). Design of an LLM-based data analysis methodology for building operation diagnostics"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/조정현 발표.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/조정현 발표.jpg",
+        "caption": "조정현, 임현우. (2026). 엘리베이터 샤프트 내 균일 냉각을 위한 유전 알고리즘 기반 급·배기 위치 최적화",
+        "captionEn": "Cho, J., Lim, H. (2026). Genetic algorithm-based optimization of supply and exhaust locations for uniform cooling within an elevator shaft"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/한지웅발표.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/한지웅발표.jpg",
+        "caption": "한지웅, 임현우. (2026). 데이터센터 폐열 회수 및 방류 수온 복원을 위한 수열원 히트펌프 시스템",
+        "captionEn": "Han, J., Lim, H. (2026). A water source heat pump system for data center waste heat recovery and discharge water temperature restoration"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/선임님 발표.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/선임님 발표.jpg",
+        "caption": "백재욱, 임현우. (2026). 공동주택 단지 실측 데이터를 활용한 단위세대 유형별 에너지 성능 격차 분석 사례 연구 (우수발표논문상)",
+        "captionEn": "Baek, J., Lim, H. (2026). A case study on the analysis of energy performance gaps by unit type using measured data from a multi-family housing complex (Outstanding Presentation Award)"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/이현수 발표.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/이현수 발표.jpg",
+        "caption": "이현수, 임현우. (2026). 도시 단위 건물 에너지 분석을 위한 일사 반영 대리모델 개발",
+        "captionEn": "Lee, H., Lim, H. (2026). Development of a solar radiation-reflecting surrogate model for urban-scale building energy analysis"
       },
       {
         "src": "News_Blog_JPG/beelab_images/News/2026 대한설비공학회 하계학술발표대회/우수발표논문상.jpg"
@@ -1088,7 +1098,7 @@
     "location": "히로시마, 일본",
     "locationEn": "Hiroshima, Japan",
     "body": "제3회 한일국제심포지엄이 일본 히로시마에서 개최되었습니다. \n이번 국제학술대회에서는 황정윤 연구원, 임지수 연구원이 다음과 같은 주제로 포스터 발표를 진행하였습니다. \n\n황정윤, 임현우. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM) \n임지수, 임현우. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling\n\n포스터 발표를 통해 여러 연구자들과 활발히 의견을 나눌 수 있는 뜻깊은 시간이었습니다. 발표를 준비한 황정윤, 임지수 연구원 모두 고생 많았습니다!",
-    "bodyEn": "The 3rd Korea-Japan International Symposium was held in Hiroshima, Japan.\nAt this international symposium, researchers Jeongyun Hwang and Jisoo Lim gave poster presentations on the following studies.\n\nPoster presenters: Jeongyun Hwang, Jisoo Lim\n\nHwang, J., Lim, H. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM)\nLim, J., Lim, H. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling\n\nThe poster session was a valuable opportunity to engage in lively discussions with researchers from both countries. Great work to Jeongyun Hwang and Jisoo Lim on preparing their presentations!",
+    "bodyEn": "The 3rd Korea-Japan International Symposium was held in Hiroshima, Japan.\nAt this international symposium, researchers Jeongyun Hwang and Jisoo Lim gave poster presentations on the following studies.\n\nHwang, J., Lim, H. (2026). Shape Calibration Factors for Improving the Accuracy of Representative Building-Based Urban Building Energy Model (UBEM)\nLim, J., Lim, H. (2026). A UAV Photogrammetry-Based Framework for Generating WWR as Geometric Input for District Building Energy Modeling\n\nThe poster session was a valuable opportunity to engage in lively discussions with researchers from both countries. Great work to Jeongyun Hwang and Jisoo Lim on preparing their presentations!",
     "images": [
       {
         "src": "News_Blog_JPG/beelab_images/News/제3회 한일국제심포지엄/001.jpg"
@@ -1127,7 +1137,7 @@
     "date": "2026-09-16",
     "location": "프라하, 체코",
     "locationEn": "Prague, Czech Republic",
-    "body": "Roomvent Conference가 체코 프라하에서 9월 15일부터 18일까지 3일간 개최되었습니다. \n이번 국제학술대회에서는 이도연 연구원, 조정현 연구원, 한지웅 연구원이 다음과 같은 주제로 발표하였습니다. \n\n한지웅, 임현우. (2026). Data Center Waste Heat Recovery with Discharge Water Temperature Restoration using Water-to-Water Heat Pumps \n조정현, 임현우. (2026). Impact of elevator shaft cooling system on the heating load of high-rise office buildings\n이도연, 임현우. (2026). Data-driven derivation of representative building shapes: a case study of office building in Seoul \n\n프라하에서 유럽의 도시 환경과 건축을 직접 체감하며, 해외 연구자들과 교류할 수 있는 뜻깊은 시간이었습니다. 발표를 준비하느라 고생한 이도연, 조정현, 한지웅 연구원에게 박수를 보냅니다.",
+    "body": "2026 Roomvent Conference가 체코 프라하에서 9월 15일부터 18일까지 3일간 개최되었습니다. \n이번 국제학술대회에서는 이도연 연구원, 조정현 연구원, 한지웅 연구원이 다음과 같은 주제로 발표하였습니다. \n\n한지웅, 임현우. (2026). Data Center Waste Heat Recovery with Discharge Water Temperature Restoration using Water-to-Water Heat Pumps \n조정현, 임현우. (2026). Impact of elevator shaft cooling system on the heating load of high-rise office buildings\n이도연, 임현우. (2026). Data-driven derivation of representative building shapes: a case study of office building in Seoul \n\n프라하에서 유럽의 도시 환경과 건축을 직접 체감하며, 해외 연구자들과 교류할 수 있는 뜻깊은 시간이었습니다. 발표를 준비하느라 고생한 이도연, 조정현, 한지웅 연구원에게 박수를 보냅니다.",
     "bodyEn": "ROOMVENT 2026 was held in Prague, Czech Republic, from September 15 to 18, 2026.\nAt this international conference, researchers Doyeon Lee, Junghyun Cho, and Jiung Han presented the following studies.\n\nPresenters: Doyeon Lee, Junghyun Cho, Jiung Han\n\nLee, D., Lim, H. (2026). Data-driven derivation of representative building shapes: a case study of office building in Seoul\nCho, J., Lim, H. (2026). Impact of elevator shaft cooling system on the heating load of high-rise office buildings\nHan, J., Lim, H. (2026). Data Center Waste Heat Recovery with Discharge Water Temperature Restoration using Water-to-Water Heat Pumps\n\nIt was a meaningful time to experience the urban environment and architecture of Europe firsthand in Prague and to exchange ideas with researchers from around the world. Congratulations to Doyeon Lee, Junghyun Cho, and Jiung Han on their presentations, and thank you for all the hard work in preparing them.",
     "images": [
       {
@@ -1176,7 +1186,7 @@
     "date": "2026-10-02",
     "location": "인천",
     "locationEn": "Incheon, South Korea",
-    "body": "한국건축친환경설비학회 추계학술발표대회가 인천 송도에서 개최되었습니다.\n이번 학술발표대회에서는 황정윤 연구원이 다음과 같은 주제로 발표하였습니다. \n\n황정윤, 임현우. (2026). UBEE 대리모델 기반 도시 건물 에너지 및 환경 시뮬레이션과 대규모 언어 모델 기반 분석 플랫폼\n\n발표를 준비한 황정윤 연구원과 함께 참석한 연구원들 모두 수고 많으셨습니다.",
+    "body": "2026 한국건축친환경설비학회 추계학술발표대회가 인천 송도에서 개최되었습니다.\n이번 학술발표대회에서는 황정윤 연구원이 다음과 같은 주제로 발표하였습니다. \n\n황정윤, 임현우. (2026). UBEE 대리모델 기반 도시 건물 에너지 및 환경 시뮬레이션과 대규모 언어 모델 기반 분석 플랫폼\n\n발표를 준비한 황정윤 연구원과 함께 참석한 연구원들 모두 수고 많으셨습니다.",
     "bodyEn": "The 2026 KIAEBS Fall Conference was held in Songdo, Incheon.\nAt this conference, researcher Jeongyun Hwang presented the following study.\n\nHwang, J., Lim, H. (2026). UBEE: A Surrogate Model-Based Urban Building Energy and Environment Simulation Platform with Large Language Model-Driven Analysis\n\nMany thanks to Jeongyun Hwang for preparing the presentation, and to all the researchers who attended the conference together.",
     "images": [
       {
@@ -1223,7 +1233,7 @@
     "date": "2026-10-15",
     "location": "보령",
     "locationEn": "Boryeong, South Korea",
-    "body": "한국태양에너지학회 추계학술발표대회가 보령에서 2026년 10월 14일부터 16일까지 3일간 개최되었습니다. \n이번 학술발표대회에서는 김인섭 연구원, 임지수 연구원, 김지영 연구원이 다음과 같은 주제로 발표하였습니다.\n\n김인섭, 임현우 (2026). 다중 에너지원 기준 수요 스케줄 산정을 위한 아파트 단지 필요 계측 세대 수 분석\n임지수, 임현우 (2026). District Building Energy Modeling 구축을 위한 입력 자료 요구 수준 \n김지영, 임현우 (2026). 강화학습 기반 다중 에이전트를 활용한 열 부하공유 시스템 구축 \n\n3일간 다양한 발표를 들으며 여러 연구자들과 교류할 수 있는 뜻깊은 자리였습니다.",
+    "body": "2026 한국태양에너지학회 추계학술발표대회가 보령에서 2026년 10월 14일부터 16일까지 3일간 개최되었습니다. \n이번 학술발표대회에서는 김인섭 연구원, 임지수 연구원, 김지영 연구원이 다음과 같은 주제로 발표하였습니다.\n\n김인섭, 임현우 (2026). 다중 에너지원 기준 수요 스케줄 산정을 위한 아파트 단지 필요 계측 세대 수 분석\n임지수, 임현우 (2026). District Building Energy Modeling 구축을 위한 입력 자료 요구 수준 \n김지영, 임현우 (2026). 강화학습 기반 다중 에이전트를 활용한 열 부하공유 시스템 구축 \n\n3일간 다양한 발표를 들으며 여러 연구자들과 교류할 수 있는 뜻깊은 자리였습니다.",
     "bodyEn": "The 2026 KSES Fall Conference was held in Boryeong from October 14 to 16, 2026.\nAt this conference, researchers Inseop Kim, Jisoo Lim, and Jiyoung Kim presented the following studies.\n\nKim, I., Lim, H. (2026). Analysis of the Required Number of Metered Units in Apartment Complexes for Baseline Demand Schedule Estimation Based on Multiple Energy Sources\nLim, J., Lim, H. (2026). Required Level of Input Data for District Building Energy Modeling Construction\nKim, J., Lim, H. (2026). Multi-Agent Reinforcement Learning-Based Thermal Load-Sharing System Framework\n\nOver the three days, the conference was a valuable opportunity to hear a wide range of presentations and exchange ideas with fellow researchers.",
     "images": [
       {
@@ -1259,7 +1269,7 @@
     "date": "2026-10-15",
     "location": "보령",
     "locationEn": "Boryeong, South Korea",
-    "body": "대한민국 녹색건축대전(제4회 에너지최적화 디자인 공모전) 시상식이 보령에서 10월 15일 진행되었습니다. \n이현수, 김지영 학부연구생이 김인애 학생과 함께 참여하여 \"강화학습 기반 다중 에이전트를 활용한 열 부하공유 시스템 구축\"으로 최우수상(한국건설기술연구원장상)을 수상하였습니다.\n\n수상을 진심으로 축하합니다 ! ",
+    "body": "2026 대한민국 녹색건축대전(제4회 에너지최적화 디자인 공모전) 시상식이 보령에서 10월 15일 진행되었습니다. \n이현수, 김지영 학부연구생이 김인애 학생과 함께 참여하여 \"강화학습 기반 다중 에이전트를 활용한 열 부하공유 시스템 구축\"으로 최우수상(한국건설기술연구원장상)을 수상하였습니다.\n\n수상을 진심으로 축하합니다 ! ",
     "bodyEn": "The award ceremony for the 2026 Korea Green Building Awards (4th Energy Optimization Design Competition) was held in Boryeong on October 15, 2026.\nUndergraduate researchers Hyeonsu Lee and Jiyoung Kim, together with Inae Kim, received the Grand Prize (KICT President's Award) for their project, \"Multi-Agent Reinforcement Learning-Based Thermal Load-Sharing System Framework.\"\n\nCongratulations on this well-deserved award!",
     "images": [
       {
@@ -1286,7 +1296,7 @@
     "date": "2026-09-30",
     "location": "인천",
     "locationEn": "Incheon, South Korea",
-    "body": "AIVC conference가 인천 송도에서 9월 20일부터 10월 1일까지 2일간 개최되었습니다. \n이번 국제학술대회에서는 김인섭 연구원, 임지수 연구원이 다음과 같은 주제로 발표하였습니다. \n\n김인섭, 임현우 (2026). Building-Use Mix Optimization for Urban Load Flattening\n임지수, 임현우 (2026). Comparing Façade Acquisition Coverage of UAV and Street-View Imagery for WWR Input in District Building Energy Modeling\n\n다양한 국가의 연구자들과 교류하며 연구 시야를 넓힐 수 있는 뜻깊은 자리였습니다. \n영어 발표를 준비하느라 고생한 김인섭, 임지수 연구원에게 박수를 보냅니다.",
+    "body": "2026 AIVC conference가 인천 송도에서 9월 20일부터 10월 1일까지 2일간 개최되었습니다. \n이번 국제학술대회에서는 김인섭 연구원, 임지수 연구원이 다음과 같은 주제로 발표하였습니다. \n\n김인섭, 임현우 (2026). Building-Use Mix Optimization for Urban Load Flattening\n임지수, 임현우 (2026). Comparing Façade Acquisition Coverage of UAV and Street-View Imagery for WWR Input in District Building Energy Modeling\n\n다양한 국가의 연구자들과 교류하며 연구 시야를 넓힐 수 있는 뜻깊은 자리였습니다. \n영어 발표를 준비하느라 고생한 김인섭, 임지수 연구원에게 박수를 보냅니다.",
     "bodyEn": "The 2026 AIVC Conference was held in Songdo, Incheon, from September 30 to October 1, 2026.\nAt this international conference, researchers Inseop Kim and Jisoo Lim presented the following studies.\n\nKim, I., Lim, H. (2026). Building-Use Mix Optimization for Urban Load Flattening\nLim, J., Lim, H. (2026). Comparing Façade Acquisition Coverage of UAV and Street-View Imagery for WWR Input in District Building Energy Modeling\n\nIt was a valuable opportunity to exchange ideas with researchers from many countries and broaden our research perspectives.\nCongratulations to Inseop Kim and Jisoo Lim on their presentations, and thank you for all the hard work in preparing them in English!",
     "images": [
       {
@@ -1317,7 +1327,7 @@
     "date": "2026-11-20",
     "location": "서울",
     "locationEn": "Seoul, South Korea",
-    "body": "대한설비공학회 동계학술발표대회가 한국과학기술회관 회의실에서 개최되었습니다. \n이번 학술발표대회에서는 이도연 연구원, 조정현 연구원, 한지웅 연구원이 다음과 같은 주제로 발표하였습니다.\n\n이도연, 임현우 (2026). 월별 에너지 사용량 기반 현장 에너지진단 범위 도출 : 건물 용도별 CPM 파라미터에 근거한 LLM 프레임워크 (우수논문발표상)\n조정현, 임현우 (2026). 변풍량 엘리베이터 샤프트 냉각 시스템의 제어 성능 평가 (우수논문발표상)\n한지웅, 임현우 (2026). 냉난방 환수 활용 급탕 연계 시스템(Hydro-Cascade)의 에너지 성능 분석\n\n이도연, 조정현 연구원이 우수논문발표상을 수상하였습니다. 축하합니다 ! ",
+    "body": "2026 대한설비공학회 동계학술발표대회가 한국과학기술회관 회의실에서 개최되었습니다. \n이번 학술발표대회에서는 이도연 연구원, 조정현 연구원, 한지웅 연구원이 다음과 같은 주제로 발표하였습니다.\n\n이도연, 임현우 (2026). 월별 에너지 사용량 기반 현장 에너지진단 범위 도출 : 건물 용도별 CPM 파라미터에 근거한 LLM 프레임워크 (우수논문발표상)\n조정현, 임현우 (2026). 변풍량 엘리베이터 샤프트 냉각 시스템의 제어 성능 평가 (우수논문발표상)\n한지웅, 임현우 (2026). 냉난방 환수 활용 급탕 연계 시스템(Hydro-Cascade)의 에너지 성능 분석\n\n이도연, 조정현 연구원이 우수논문발표상을 수상하였습니다. 축하합니다 ! ",
     "bodyEn": "The 2026 SAREK Winter Conference was held at the Korea Science and Technology Center.\nAt this conference, researchers Doyeon Lee, Junghyun Cho, and Jiung Han presented the following studies.\n\nLee, D., Lim, H. (2026). Deriving the Scope of On-Site Energy Audits from Monthly Energy Consumption Data: An LLM Framework Based on Building-Type-Specific CPM Parameters (Outstanding Presentation Award)\nCho, J., Lim, H. (2026). Control Performance Evaluation of an Elevator Shaft Cooling System with a Variable-Speed Fan (Outstanding Presentation Award)\nHan, J., Lim, H. (2026). Energy Performance Analysis of a Return-Water-Integrated WWHP DHW System Using Space-Conditioning Return Water for Domestic Hot Water Production\n\nDoyeon Lee and Junghyun Cho received the Outstanding Presentation Award. Congratulations!",
     "images": [
       {
