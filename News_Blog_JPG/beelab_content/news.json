@@ -1290,10 +1290,14 @@
         "src": "News_Blog_JPG/beelab_images/News/2026 AIVC Conference/presentation-room.jpg"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 AIVC Conference/인섭 발표1.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 AIVC Conference/인섭 발표1.jpg",
+        "caption": "김인섭, 임현우 (2026). Building-Use Mix Optimization for Urban Load Flattening",
+        "captionEn": "Kim, I., Lim, H. (2026). Building-Use Mix Optimization for Urban Load Flattening"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2026 AIVC Conference/지수 발표1.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2026 AIVC Conference/지수 발표1.jpg",
+        "caption": "임지수, 임현우 (2026). Comparing Façade Acquisition Coverage of UAV and Street-View Imagery for WWR Input in District Building Energy Modeling",
+        "captionEn": "Lim, J., Lim, H. (2026). Comparing Façade Acquisition Coverage of UAV and Street-View Imagery for WWR Input in District Building Energy Modeling"
       },
       {
         "src": "News_Blog_JPG/beelab_images/News/2026 AIVC Conference/참여 사진.jpg"
