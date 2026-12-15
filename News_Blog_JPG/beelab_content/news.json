@@ -31,8 +31,8 @@
     "date": "2025-12-04",
     "location": "서울",
     "locationEn": "Seoul, South Korea",
-    "body": "발표자: 한지웅\n수상자: 한지웅, 최다정, 김동준\n한지웅, 임현우. (2025). 수열원 히트펌프 기반 데이터센터 폐열 활용 급탕과 방류 수온 회복 시스템",
-    "bodyEn": "Presenter: Jiung Han\nAwardees: Jiung Han, Dajeong Choi, Dongjun Kim\nHan, J., Lim, H. (2025). Water source heat pump based hot water supply and discharge water temperature recovery system utilizing data center waste heat",
+    "body": "2025 녹색건축한마당이 12월 4일 서울에서 개최되었습니다. \n이번 행사에서는 한지웅 연구원이 다음과 같은 주제로 발표를 진행하였습니다. \n\n한지웅, 임현우. (2025). 수열원 히트펌프 기반 데이터센터 폐열 활용 급탕과 방류 수온 회복 시스템\n\n이 연구로 한지웅 연구원이 최다정, 김동준 학생과 함께 국토부장관상을 수상하였습니다. \n발표를 준비하느라 고생한 한지웅 연구원에게 박수를 보내며, 수상을 진심으로 축하합니다!",
+    "bodyEn": "The 2025 Green Building Festival was held in Seoul on December 4, 2025.\nAt this event, researcher Jiung Han presented the following study.\n\nHan, J., Lim, H. (2025). Water source heat pump-based hot water supply and discharge water temperature recovery system utilizing data center waste heat\n\nFor this study, Jiung Han, together with Dajeong Choi and Dongjun Kim, received the Minister of Land, Infrastructure and Transport Award.\nCongratulations to Jiung Han on his hard work preparing the presentation and on this well-deserved award!",
     "images": [
       {
         "src": "News_Blog_JPG/beelab_images/News/2025 녹색건축 한마당/001.jpg"
@@ -41,7 +41,9 @@
         "src": "News_Blog_JPG/beelab_images/News/2025 녹색건축 한마당/002.jpg"
       },
       {
-        "src": "News_Blog_JPG/beelab_images/News/2025 녹색건축 한마당/003.jpg"
+        "src": "News_Blog_JPG/beelab_images/News/2025 녹색건축 한마당/003.jpg",
+        "caption": "한지웅, 임현우. (2025). 수열원 히트펌프 기반 데이터센터 폐열 활용 급탕과 방류 수온 회복 시스템",
+        "captionEn": "Han, J., Lim, H. (2025). Water source heat pump based hot water supply and discharge water temperature recovery system utilizing data center waste heat"
       }
     ]
   },
