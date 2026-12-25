@@ -989,24 +989,23 @@ a.project-card { display: block; }
 /* BLOG / NEWS DYNAMIC GRID */
 .bn-featured {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   margin-bottom: 40px;
 }
-.bn-featured .bn-card .bn-card-img,
-.bn-featured .bn-card .bn-no-img { aspect-ratio: 4/3; }
-.bn-featured .bn-card-title {
-  font-size: 15px;
-  -webkit-line-clamp: 2;
+.bn-featured .bn-card-img,
+.bn-featured .bn-no-img {
+  aspect-ratio: 16/9;
+  max-height: 300px;
 }
-.bn-featured .bn-card-date {
-  font-size: 11px;
-  color: var(--text-muted);
-  margin-bottom: 4px;
+.bn-featured .bn-card-title {
+  display: block;
+  font-size: clamp(18px, 2.2vw, 24px);
+  overflow-wrap: anywhere;
 }
 .bn-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 .bn-card {
@@ -1042,8 +1041,9 @@ a.project-card { display: block; }
   overflow: hidden;
 }
 .bn-card-date {
+  display: block;
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--text-mid);
   margin-top: 6px;
 }
 .bn-no-img {
@@ -1068,8 +1068,10 @@ a.project-card { display: block; }
 }
 #bn-modal { display: none; }
 @media (max-width: 900px) {
-  .bn-featured { grid-template-columns: 1fr; }
-  .bn-grid { grid-template-columns: 1fr; }
+  .bn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .bn-featured, .bn-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ===== Research group full-screen hero (.rhero) — shared by Building Systems / Data & Analysis / Building & Urban Modeling ===== */

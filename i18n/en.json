@@ -184,7 +184,20 @@
       "title": "UBEE Platform"
     }
   },
+  "blog": {
+    "earlier": "Earlier Posts"
+  },
+  "news": {
+    "earlier": "Earlier News"
+  },
   "contact": {
+    "apply": {
+      "heading": "How to Apply",
+      "instructions": "Graduate and undergraduate internship applicants should attach the following documents to their first email.",
+      "statement": "Personal statement",
+      "transcript": "Academic transcript",
+      "cv": "Curriculum vitae (CV)"
+    },
     "addressBlock": "<strong>Address</strong>　120 Neungdong-ro, Gwangjin-gu, Seoul<br><span style=\"visibility:hidden;\"><strong>Address</strong>　</span>509, Architecture Building, Konkuk University"
   },
   "dynamic": {

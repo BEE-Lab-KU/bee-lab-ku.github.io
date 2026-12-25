@@ -313,13 +313,12 @@ function renderBNPage(prefix, items, type) {
   var featured = document.getElementById(prefix + '-featured');
   var grid = document.getElementById(prefix + '-grid');
   if (!featured || !grid) return;
-  var top3 = items.slice(0, 3);
-  var rest = items.slice(3);
-  featured.innerHTML = top3.map(function(item, i) {
-    return buildCard(item, i, type);
+  var featuredCount = 2;
+  featured.innerHTML = items.slice(0, featuredCount).map(function(item, i) {
+    return buildCard(item, i, type, true);
   }).join('');
-  grid.innerHTML = rest.map(function(item, i) {
-    return buildCard(item, i + 3, type);
+  grid.innerHTML = items.slice(featuredCount).map(function(item, i) {
+    return buildCard(item, i + featuredCount, type);
   }).join('');
 }
 
@@ -340,7 +339,7 @@ function bnFirstImage(item) {
   return (item.images && item.images.length) ? bnImgSrc(item.images[0]) : '';
 }
 
-function buildCard(item, idx, type) {
+function buildCard(item, idx, type, showDate) {
   var first = bnFirstImage(item);
   var title = localizedField(item, 'title');
   var html = '<div class="bn-card" data-type="' + type + '" data-idx="' + idx + '">';
@@ -352,6 +351,9 @@ function buildCard(item, idx, type) {
   }
   html += '<div class="bn-card-body">';
   html += '<div class="bn-card-title">' + escapeHtml(title) + '</div>';
+  if (showDate && item.date) {
+    html += '<time class="bn-card-date">' + escapeHtml(item.date) + '</time>';
+  }
   html += '</div></div>';
   return html;
 }
