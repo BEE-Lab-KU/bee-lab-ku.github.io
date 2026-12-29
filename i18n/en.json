@@ -122,14 +122,17 @@
   },
   "tag": {
     "aiReport": "AI Report",
+    "bootcamp": "Bootcamp",
     "calendar": "Calendar",
     "conference": "Conference",
     "energyUsageAnalysis": "Energy Usage Analysis",
     "greenRemodeling": "Green Remodeling",
     "influencingFactorAnalysis": "Influencing Factor Analysis",
+    "knowledgeSharing": "Knowledge Sharing",
     "loadFlattening": "Load Flattening",
     "multiSourceDataLinkage": "Multi-Source Data Linkage",
     "nationalBuildingEnergyDb": "National Building Energy Integrated DB",
+    "paperTranslation": "Paper Translation",
     "postOccupancyEval": "Post-Occupancy Evaluation",
     "presentationSession": "Presentation Session",
     "renewableEnergy": "Renewable Energy",
@@ -161,6 +164,7 @@
     },
     "membersOnly": "🔒 Members Only",
     "paperHive": {
+      "summary": "BEE Lab researchers read papers and share what they learn. The accumulated knowledge is shared across the lab.",
       "title": "Paper Reading Assistant Tool"
     },
     "pickATime": {
